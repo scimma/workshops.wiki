@@ -1,9 +1,9 @@
 # SCiMMA Town Hall Meetings: December 2018
 
-* 11 December 2018 at 11:00 US/Central
-* 18 December 2018 at 14:00 US/Central
+* 11 December 2018 at 11:00 US/Central: Join from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/436476075
+* 18 December 2018 at 14:00 US/Central: Join from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/558590032
 
-**Zoom conferencing connection information will be posted soon at the end of this entry**
+Telephone and other connection information is posted below.
 
 # Agenda
 
