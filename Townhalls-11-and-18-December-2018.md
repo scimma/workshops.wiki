@@ -1,4 +1,7 @@
-[[_TOC_]]
+* [Agenda](#agenda)
+* [Attendance](#attendance)  
+* [Minutes](#minutes)  
+* [Connection Information](#connection-information)  
 
 Recent breakthrough observations of GW170817A and IceCube-170922A highlight the promise, opportunities and challenges of the emerging field of Multi-Messenger Astrophysics (MMA). 
 
@@ -21,6 +24,8 @@ to hear about the goals of the project, to discuss community needs, science driv
 * How to get involved [Sign up](https://goo.gl/forms/qiTTx3SwXW6ftcUu1)
 
 # Attendance
+
+# Minutes
 
 # Connection information
 
