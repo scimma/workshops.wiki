@@ -32,7 +32,6 @@ to hear about the goals of the project, to discuss community needs, science driv
 ## 11 December at 11:00 US/Central
 
 Topic: SCIMMA
-Time: Dec 11, 2018 12:00 PM Eastern Time (US and Canada)
 
 Join from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/436476075
 
@@ -63,7 +62,6 @@ Or an H.323/SIP room system:
 ## 18 December at 14:00 US/Central
 
 Topic: SCIMMA
-Time: Dec 18, 2018 3:00 PM Eastern Time (US and Canada)
 
 Join from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/558590032
 
