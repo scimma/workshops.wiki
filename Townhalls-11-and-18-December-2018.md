@@ -18,10 +18,18 @@ to hear about the goals of the project, to discuss community needs, science driv
 
 # Agenda
 
-* Welcome 
-* Overview of SCiMMA (https://scimma.org)
-* Discussion of why, how, and when
-* How to get involved [Sign up](https://goo.gl/forms/qiTTx3SwXW6ftcUu1)
+* Welcome [2 minutes]
+   * Please mute when not speaking
+   * Please use the hand-up utility if you would like to ask a question
+* Overview of SCiMMA [20 minutes]
+   * [Slides](http://bit.ly/2rvrbXB)
+   * [SCiMMA website](https://scimma.org)
+* Discussion
+   * General questions/discussion [~10 minutes]
+   * What interdisciplinary opportunities and challenges do you see? [~10 minutes]
+   * How would an institute bring value? [~10 minutes]
+* How to get involved [5 minutes]
+   * [Sign up](https://goo.gl/forms/qiTTx3SwXW6ftcUu1)
 
 # Attendance
 
