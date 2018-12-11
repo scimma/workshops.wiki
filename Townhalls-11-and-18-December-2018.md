@@ -21,6 +21,7 @@ to hear about the goals of the project, to discuss community needs, science driv
 * Welcome [2 minutes]
    * Please mute when not speaking
    * Please use the hand-up utility if you would like to ask a question
+   * Please say your name and your affiliation the first time you speak
 * Overview of SCiMMA [20 minutes]
    * [Slides](http://bit.ly/2rvrbXB)
    * [SCiMMA website](https://scimma.org)
