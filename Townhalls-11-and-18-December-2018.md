@@ -9,8 +9,6 @@ The Community Planning for Scalable Cyberinfrastructure to support Multi-Messeng
 
 Please join one of our virtual town-hall meetings
 
-* 11 December 2018 at 11:00 US/Central
-   * Join via Zoom from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/436476075
 * 18 December 2018 at 14:00 US/Central
    * Join via Zoom from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/558590032
 
@@ -41,6 +39,9 @@ to hear about the goals of the project, to discuss community needs, science driv
 ## 11 December at 11:00 US/Central
 
 Topic: SCIMMA
+
+* 11 December 2018 at 11:00 US/Central
+   * Join via Zoom from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/436476075
 
 Join from PC, Mac, Linux, iOS or Android: https://psu.zoom.us/j/436476075
 
