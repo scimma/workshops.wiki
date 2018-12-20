@@ -1,4 +1,5 @@
 * [Agenda](#agenda)
+* [Participants](#participants)
 
 This workshop will be held at Columbia University in New York on 25-26 January 2019. It is one of a series of workshops being organized by the Community Planning for Scalable Cyberinfrastructure to support Multi-Messenger Astrophysics (SCiMMA; https://scimma.org) project which involves interested physicists, astronomers, computer scientists, data scientists and others in an NSF-funded community planning project to understand and document the cyberinfrastructure needs to realize the promise of MMA.
 
@@ -37,4 +38,4 @@ Saturday Jan 26, 2019
 * 4:45-5:00 General closing discussion (planning next steps)
 * 5:00 Departure time
 
-# Attendance
+# Participants
