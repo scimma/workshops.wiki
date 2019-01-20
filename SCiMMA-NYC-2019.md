@@ -15,6 +15,7 @@ After perusing the agenda below, you find that 1 or more topics are not covered 
 [Official Program](https://docs.google.com/document/d/1KW6XbK_TKPb9o9tlSW_QrD3NLYZpi2K7A_v83Op61w0/edit?usp=sharing)
 
 Friday Jan 25, 2019
+* 8:30 Breakfast
 * 8:50 Welcome and Opening Remarks (Zsuzsa Marka - Columbia)
 * 9:00-10:30 Introduction to the science, workflow and constraints of MMA
   * 9:00-9:30 Gravitational Wave MMA (Patrick Brady - UWM)
@@ -31,6 +32,7 @@ Friday Jan 25, 2019
 * 5:30 - Break for the day
 
 Saturday Jan 26, 2019
+* 8:30 Breakfast
 * 9:00-10:55 Stakeholder presentations: What LIGO, IceCube, LSST do right now/goals for 10 years in the future. 
   * 9:00-9:15 Reminder of the results of requirements + brainstorming discussion (Philip Chang - UWM)
   * 9:15-9:40 LIGO cyberinfrastructure/workflow for MMA (Warren Anderson - UWM) 
