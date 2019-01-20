@@ -6,7 +6,9 @@ This workshop will be held at Columbia University in New York on 25-26 January 2
 
 # Important Participant Information
 
-After perusing the agenda below, you find that 1 or more topics are not covered and you are able to give a short (8+2 minutes) talk, please e-mail Philip Chang (chang65@uwm.edu) with the title and you will be given a spot during the Saturday lunch session.
+Please rank you choice of breakout session here: 
+
+After perusing the agenda below, you find that 1 or more topics are not covered and you are able to give a short (8+2 minutes) talk, please e-mail Philip Chang (chang65@uwm.edu) with the title and you will be given a spot during Saturday's lunch session.
 
 # Agenda
 
