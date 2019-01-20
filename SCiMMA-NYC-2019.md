@@ -1,4 +1,4 @@
-* [Important Participant Information](#important participant information)
+* [Important Participant Information](#important)
 * [Agenda](#agenda)
 * [Location](#location)
 
