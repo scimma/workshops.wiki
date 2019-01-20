@@ -1,5 +1,5 @@
 * [Agenda](#agenda)
-* [Location] (#location)
+* [Location](#location)
 
 This workshop will be held at Columbia University in New York on 25-26 January 2019. It is one of a series of workshops being organized by the Community Planning for Scalable Cyberinfrastructure to support Multi-Messenger Astrophysics (SCiMMA; https://scimma.org) project which involves interested physicists, astronomers, computer scientists, data scientists and others in an NSF-funded community planning project to understand and document the cyberinfrastructure needs to realize the promise of MMA.
 
@@ -41,3 +41,17 @@ Saturday Jan 26, 2019
 * 5:00 Departure time
 
 # Location
+The workshop is held within the Physics Department of Columbia University
+
+Pupin Hall
+Center for Theoretical Physics, 8th Floor
+
+[Link to Google Maps.](https://goo.gl/maps/MHASr17ix3K2)
+
+Pupin Hall is at the north side of campus by 120th St.
+
+You may enter from campus, going through the gates on 116th St by the #1 subway station and walking north along the west side of campus (see map below)
+
+You can also access Pupin by entering the Northwest Corner Building from the corner of 120th and Broadway, turning left and going past the staircase to a door to the 2nd floor of Pupin.
+
+[[images/pupin.png]]
