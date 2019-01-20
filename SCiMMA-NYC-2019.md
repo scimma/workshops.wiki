@@ -43,10 +43,9 @@ Saturday Jan 26, 2019
 # Location
 The workshop is held within the Physics Department of Columbia University
 
-Pupin Hall
-Center for Theoretical Physics, 8th Floor
+Pupin Hall [(Google Maps.)](https://goo.gl/maps/MHASr17ix3K2)
 
-[Link to Google Maps.](https://goo.gl/maps/MHASr17ix3K2)
+Center for Theoretical Physics, 8th Floor
 
 Pupin Hall is at the north side of campus by 120th St.
 
