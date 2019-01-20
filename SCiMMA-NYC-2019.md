@@ -5,6 +5,8 @@ This workshop will be held at Columbia University in New York on 25-26 January 2
 
 # Agenda
 
+[Official Program](https://docs.google.com/document/d/1KW6XbK_TKPb9o9tlSW_QrD3NLYZpi2K7A_v83Op61w0/edit?usp=sharing)
+
 Friday Jan 25, 2019
 * 8:50 Welcome and Opening Remarks (Zsuzsa Marka - Columbia)
 * 9:00-10:30 Introduction to the science, workflow and constraints of MMA
